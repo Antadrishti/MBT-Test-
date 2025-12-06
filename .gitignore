@@ -1,0 +1,21 @@
+venv/
+
+# Data artifacts
+data/raw_videos/
+data/extracted_frames/
+data/annotations/
+data/calibration/
+
+# Model artifacts
+models/ball_detector/
+models/pose/
+models/strength_regressor/
+models/training_checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Python caches and test artifacts
+.pytest_cache/
+__pycache__/
+*.pyc
